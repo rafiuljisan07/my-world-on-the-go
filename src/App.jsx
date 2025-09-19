@@ -8,7 +8,7 @@ const countriesPromise = fetch('https://openapi.programming-hero.com/api/all')
 function App() {
   return (
     <>
-      <Suspense>
+      <Suspense fallback={<h1>Countries are Loading... 🌏🌏🌏</h1>}>
         <Countries countriesPromise={countriesPromise}></Countries>
       </Suspense>
     </>

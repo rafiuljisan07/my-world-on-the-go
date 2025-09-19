@@ -1,0 +1,10 @@
+ .desh{
+       border: 2px solid aquamarine;
+        border-radius: 10px;
+       margin-bottom: 12px;
+        padding: 10px;
+        box-shadow: 0px 0px 8px aquamarine;
+        display: flex;
+        align-items: first center;
+        gap: 16px;
+    }
